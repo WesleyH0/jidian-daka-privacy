@@ -1,213 +1,1309 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>极点打卡技术支持 / Jidian Habit Tracker Support</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>极点打卡技术支持</title>
   <style>
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      box-sizing: border-box;
       max-width: 920px;
       margin: 0 auto;
-      padding: 32px 20px 56px;
-      line-height: 1.8;
+      padding: 28px clamp(16px, 5vw, 40px) 56px;
+      font: 16px/1.8 system-ui, -apple-system, "Segoe UI", sans-serif;
       color: #1f2523;
-      background: #ffffff;
+      background: #fff;
+      overflow-wrap: break-word;
     }
-    h1 { font-size: 30px; margin-bottom: 8px; }
-    h2 {
-      margin-top: 36px;
-      font-size: 22px;
-      border-top: 1px solid #e8eeee;
-      padding-top: 16px;
-    }
-    p, li { font-size: 16px; }
-    ul { padding-left: 22px; }
-    li { margin: 10px 0; }
-    a {
-      color: #179c8f;
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      box-sizing: border-box;
+      padding: 6px 12px;
+      border: 1px solid #cdd7d4;
+      border-radius: 8px;
+      color: #245447;
+      font-size: 15px;
+      line-height: 1.4;
       text-decoration: none;
-      font-weight: 600;
     }
-    a:hover { text-decoration: underline; }
-    .date, .footer { color: #66736f; }
-    .en { color: #44514d; }
-    strong { color: #111817; }
+    nav a:hover { background: #edf5f2; }
+    nav a[aria-current="true"] { border-color: #245447; color: #fff; background: #245447; }
+    a:focus-visible { outline: 2px solid #245447; outline-offset: 3px; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 34px); line-height: 1.3; }
+    h2 {
+      margin: 32px 0 10px;
+      padding-top: 14px;
+      border-top: 1px solid #e0e8e5;
+      font-size: 21px;
+      line-height: 1.4;
+    }
+    p { margin: 0 0 14px; }
+    h3 { margin: 24px 0 6px; font-size: 18px; line-height: 1.4; }
+    details { border-bottom: 1px solid #e0e8e5; }
+    summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
+    summary:hover { color: #245447; }
+    summary:focus-visible { outline: 2px solid #245447; outline-offset: 2px; }
+    details p { margin: 0 0 12px; padding-inline-start: 16px; }
+    .date, footer { color: #51615c; }
+    article a { color: #245447; }
+    footer { margin-top: 36px; }
+    article:not([hidden]) ~ article:not([hidden]) {
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 2px solid #e0e8e5;
+    }
   </style>
 </head>
-
 <body>
-  <h1>极点打卡技术支持 / Jidian Habit Tracker Support</h1>
+  <nav aria-label="选择语言">
+    <a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+    <a href="#zh-Hant-TW" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文（台灣）</a>
+    <a href="#zh-Hant-HK" hreflang="zh-Hant-HK" lang="zh-Hant-HK">繁體中文（香港）</a>
+    <a href="#en" hreflang="en" lang="en">English</a>
+    <a href="#ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="#ko" hreflang="ko" lang="ko">한국어</a>
+    <a href="#fr" hreflang="fr" lang="fr">Français</a>
+    <a href="#de" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+  <main>
+    <article id="zh-Hans" lang="zh-Hans" data-language-label="选择语言">
+      <h1>极点打卡技术支持</h1>
+      <p class="date">更新日期：<time datetime="2026-12-11">2026年12月11日</time></p>
+      <p>感谢你使用「极点打卡」（英文名：Jidian Check）。如果你在使用过程中遇到问题，或希望提出功能建议，可以通过本页面了解常见问题并联系我们。</p>
 
-  <p class="date">
-    更新日期：2026年6月13日<br />
-    Last Updated: June 13, 2026
-  </p>
+      <h2>联系我们</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>为了更快定位问题，建议你在邮件中说明：设备型号、iOS 或 iPadOS 版本、App 版本、问题发生页面，以及可以复现问题的操作步骤。</p>
+      <p>你也可以在 App 的「设置」→「意见反馈」选择「写邮件」或「复制邮箱地址」。</p>
 
-  <p>
-    感谢你使用「极点打卡」（英文名：Jidian Habit Tracker）。如果你在使用过程中遇到问题，或希望提出功能建议，可以通过本页面了解常见问题并联系我们。
-  </p>
+      <h2>常见问题</h2>
+      <h3>打卡与提醒</h3>
+      <details>
+        <summary>如何创建打卡项目？</summary>
+        <p>点击添加按钮，输入项目名称，选择颜色，并设置打卡方式和频率。图标会根据项目名称自动匹配。</p>
+      </details>
+      <details>
+        <summary>轻松打卡和记录打卡有什么区别？</summary>
+        <p>轻松打卡适合喝水、早睡等简单习惯，点击一次即可完成；记录打卡适合健身、学习、复盘等需要留下当天备注的项目。</p>
+      </details>
+      <details>
+        <summary>如何完成今日打卡？</summary>
+        <p>在「今日」页面点击项目左侧的圆圈。使用「记录打卡」的项目可以在完成后填写备注。</p>
+      </details>
+      <details>
+        <summary>如何查看或编辑备注？</summary>
+        <p>进入项目详情，在日历中选择日期，在下方「当日记录」里查看备注，或点击添加、编辑。</p>
+      </details>
+      <details>
+        <summary>如何取消今天的打卡？</summary>
+        <p>进入项目详情，在「今天已经完成」区域点击「取消今天完成」。</p>
+      </details>
+      <details>
+        <summary>如何补卡或撤销补卡？</summary>
+        <p>进入仍在进行的项目详情，在日历中选择过去的日期。在「当日记录」点「补卡」，已完成的日期可点「取消补卡」。未来日期不能补卡，已结束的项目记录仅供查看。</p>
+      </details>
+      <details>
+        <summary>如何设置提醒？</summary>
+        <p>进入项目详情页，开启每日提醒并选择提醒时间。提醒会在你的设备本地触发。</p>
+      </details>
+      <details>
+        <summary>提醒没有出现怎么办？</summary>
+        <p>请确认系统通知权限已开启，并检查专注模式、勿扰模式、低电量模式或系统通知设置是否限制了提醒。</p>
+      </details>
+      <details>
+        <summary>如何查看日历和历史记录？</summary>
+        <p>进入项目详情页，可以查看该项目的完成日期、当前连续、总完成次数和当日备注。</p>
+      </details>
+      <details>
+        <summary>如何结束或重新开启项目？</summary>
+        <p>进入项目详情页，可以结束不再使用的项目；如果误操作，也可以重新开启。</p>
+      </details>
+      <details>
+        <summary>为什么无法再创建项目？</summary>
+        <p>免费版最多可同时保留 2 个进行中的项目。可以结束一个暂时不用的项目并保留历史，或升级 Pro 解锁无限项目。</p>
+      </details>
 
-  <p class="en">
-    Thank you for using Jidian Habit Tracker. If you encounter an issue or would like to share feedback, this page provides common help topics and contact information.
-  </p>
+      <h3>专注计时</h3>
+      <details>
+        <summary>如何开始专注？</summary>
+        <p>打开「专注」，点「调整时长」，选择预设时长或输入 1 至 180 分钟。选好模式后点「开始专注」。常用时长可以保存下来。</p>
+      </details>
+      <details>
+        <summary>连续专注和灵活专注有什么区别？</summary>
+        <p>「连续专注」不能暂停。计时结束前离开 App 或锁屏会中止专注。「灵活专注」可以暂停和继续，未暂停时离开 App 或锁屏仍会计时。</p>
+      </details>
+      <details>
+        <summary>免费版可以专注几次？</summary>
+        <p>免费版可完成 15 次专注。提前结束或中途被打断且未完成的专注，不会消耗免费次数。用完后仍可查看历史，开启新的专注需要 Pro。</p>
+      </details>
+      <details>
+        <summary>在哪里查看专注统计和历史？</summary>
+        <p>完成一次专注后，在「洞察」→「专注统计」查看近 7 天、本月和累计完成次数，点击「专注记录」查看明细。专注记录保存在当前设备。</p>
+      </details>
 
-  <h2>联系我们 / Contact Us</h2>
+      <h3>主屏幕小组件</h3>
+      <details>
+        <summary>如何添加小组件并选择项目？</summary>
+        <p>长按主屏幕空白处，打开系统的小组件列表，搜索「极点打卡」并添加。添加后长按小组件并编辑，可以选择项目及显示顺序。小、中、大尺寸分别最多显示 1、3、5 个项目。</p>
+      </details>
+      <details>
+        <summary>如何用小组件打卡？</summary>
+        <p>「轻松打卡」可以直接在小组件上完成。点「记录打卡」项目的备注按钮会打开 App，在那里继续打卡和填写备注。</p>
+      </details>
+      <details>
+        <summary>为什么有些项目没有显示在小组件里？</summary>
+        <p>小组件只显示进行中的项目。开启「Face ID 隐私锁」后，标为「需要隐私锁」的项目也会隐藏，这些项目的提醒不会显示项目名称。如要在小组件中显示某个项目，可在该项目详情关闭「需要隐私锁」。</p>
+      </details>
 
-  <p>
-    邮箱 / Email：764725516@qq.com
-  </p>
+      <h3>洞察与统计</h3>
+      <details>
+        <summary>洞察页面可以看什么？</summary>
+        <p>免费版可查看本月概览、项目周对比、目标进度和近 7 天打卡趋势。Pro 可查看自选日期范围的趋势和排行，以及项目频率分布和连续记录。</p>
+      </details>
+      <details>
+        <summary>如何查看指定日期范围的趋势？</summary>
+        <p>Pro 用户可在「洞察」的「打卡趋势」中打开日期菜单，选择预设范围，或点「自定义日期」设置开始和结束日期。</p>
+      </details>
+      <details>
+        <summary>如何保存洞察图片？</summary>
+        <p>Pro 用户可以在洞察页保存整页洞察图到相册。保存时可能需要照片保存权限。</p>
+      </details>
 
-  <p>
-    为了更快定位问题，建议你在邮件中说明：设备型号、iOS 或 iPadOS 版本、App 版本、问题发生页面，以及可以复现问题的操作步骤。
-  </p>
+      <h3>Pro 与购买</h3>
+      <details>
+        <summary>如何升级 Pro？</summary>
+        <p>在 App 内的升级入口通过 App Store 内购解锁 Pro 功能。付款和退款由 Apple App Store 处理。</p>
+      </details>
+      <details>
+        <summary>如何恢复购买？</summary>
+        <p>已经购买 Pro 的用户可在升级区域点击「恢复购买」。请使用购买时的同一个 Apple 账户。</p>
+      </details>
+      <details>
+        <summary>Pro 包含哪些功能？</summary>
+        <p>Pro 包含无限项目、无限专注次数、CSV 导出、iCloud 私有备份、Face ID 隐私锁、高级统计和保存洞察图片。</p>
+      </details>
+      <details>
+        <summary>如何导出 CSV？</summary>
+        <p>Pro 用户可在「设置」→「高级功能」选择「导出 CSV」。App 会生成两份文件，一份是打卡项目及记录，一份是洞察统计。你可以在分享菜单中保存或发送文件。</p>
+      </details>
 
-  <p class="en">
-    To help us investigate faster, please include your device model, iOS or iPadOS version, App version, the screen where the issue happened, and the steps to reproduce the issue.
-  </p>
+      <h3>语言、备份与隐私</h3>
+      <details>
+        <summary>如何切换 App 语言？</summary>
+        <p>打开「设置」→「语言」，选择所需语言，或选择「跟随系统」。</p>
+      </details>
+      <details>
+        <summary>iCloud 私有备份如何工作？</summary>
+        <p>开启后，数据可能通过你自己的 Apple iCloud 账户在设备之间同步。我们无法读取或管理你的 iCloud 数据。</p>
+      </details>
+      <details>
+        <summary>Face ID 隐私锁会保存面容数据吗？</summary>
+        <p>不会。Face ID 或 Touch ID 验证由 iOS 系统完成，App 不会获取或保存你的生物识别数据。</p>
+      </details>
+      <details>
+        <summary>数据是否会上传到服务器？</summary>
+        <p>默认情况下，你的打卡项目、记录、备注和统计数据保存在本地设备。我们不要求注册账号，也不使用自有服务器保存你的打卡内容。</p>
+      </details>
 
-  <h2>常见问题 / Frequently Asked Questions</h2>
+      <h2>问题反馈</h2>
+      <p>如果你遇到购买或恢复购买失败、提醒不触发、iCloud 同步异常、CSV 导出失败、Face ID 隐私锁无法使用、洞察图片保存失败等问题，请通过邮箱联系我们。</p>
 
-  <ul>
-    <li>
-      <strong>如何创建打卡项目：</strong>点击添加按钮，输入项目名称，选择颜色，并设置打卡方式和频率。图标会根据项目名称自动匹配。
-      <br />
-      <span class="en"><strong>How do I create a check-in project?</strong> Tap the add button, enter a project name, choose a color, then set the check-in style and frequency. The icon is matched automatically based on the project name.</span>
-    </li>
+      <h2>隐私政策</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#zh-Hans" hreflang="zh-Hans">查看隐私政策</a></p>
+      <footer>© 极点打卡</footer>
+    </article>
 
-    <li>
-      <strong>轻松打卡和记录打卡有什么区别：</strong>轻松打卡适合喝水、早睡等简单习惯，点击一次即可完成；记录打卡适合健身、学习、复盘等需要留下当天备注的项目。
-      <br />
-      <span class="en"><strong>What is the difference between Quick check-in and Record check-in?</strong> Quick check-in is for simple habits such as drinking water or going to bed early. Record check-in is for projects where you may want to add a note, such as workouts, study, or reviews.</span>
-    </li>
+    <article id="zh-Hant-TW" lang="zh-Hant-TW" data-language-label="選擇語言">
+      <h1>極點打卡技術支援</h1>
+      <p class="date">更新日期：<time datetime="2026-12-11">2026 年 12 月 11 日</time></p>
+      <p>感謝你使用「極點打卡」（英文名稱：Jidian Check）。如果你遇到問題或想提出功能建議，可以先查看常見問題，也可以與我們聯絡。</p>
 
-    <li>
-      <strong>如何完成今日打卡：</strong>在「今天」页面点击项目左侧的圆圈即可完成当天打卡。记录打卡项目完成后可以填写当天备注。
-      <br />
-      <span class="en"><strong>How do I complete today’s check-in?</strong> On the Today screen, tap the circle next to a project. For Record check-in projects, you can add a note after completing it.</span>
-    </li>
+      <h2>聯絡我們</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>為了更快找出問題，請在電子郵件中附上裝置型號、iOS 或 iPadOS 版本、App 版本、發生問題的畫面，以及重現問題的操作步驟。</p>
+      <p>也可以在 App 的「設定」→「意見回饋」選擇「撰寫郵件」或「複製電子郵件地址」。</p>
 
-    <li>
-      <strong>如何查看或编辑备注：</strong>进入项目详情页，在日历下方的当日记录区域查看或编辑当天备注。
-      <br />
-      <span class="en"><strong>How do I view or edit notes?</strong> Open the project details screen. You can view or edit the day note below the calendar.</span>
-    </li>
+      <h2>常見問題</h2>
+      <h3>打卡與提醒</h3>
+      <details>
+        <summary>如何建立打卡項目？</summary>
+        <p>點選新增按鈕，輸入名稱，選擇顏色，再設定打卡方式與頻率。圖示會依項目名稱自動配對。</p>
+      </details>
+      <details>
+        <summary>快速打卡和備註打卡有什麼不同？</summary>
+        <p>「快速打卡」適合喝水、早睡等點一下即可完成的習慣。「備註打卡」適合運動、學習等需要留下備註的項目。</p>
+      </details>
+      <details>
+        <summary>如何完成今日打卡？</summary>
+        <p>在「今日」頁面點一下項目左側的圓圈。使用「備註打卡」的項目完成後可以填寫備註。</p>
+      </details>
+      <details>
+        <summary>如何查看或編輯備註？</summary>
+        <p>進入項目詳情，在日曆上選擇日期，再到下方的「當日記錄」查看、新增或編輯備註。</p>
+      </details>
+      <details>
+        <summary>如何取消今天的打卡？</summary>
+        <p>進入項目詳情，在「今天已經完成」區塊點選「取消今天的打卡」。</p>
+      </details>
+      <details>
+        <summary>如何補打卡或取消補打卡？</summary>
+        <p>進入進行中的項目，在日曆選擇過去的日期，然後在「當日記錄」點選「補打卡」或「取消補打卡」。未來的日期無法打卡，已結束項目的記錄只能查看。</p>
+      </details>
+      <details>
+        <summary>如何設定提醒？</summary>
+        <p>在項目詳情開啟「每日提醒」並選擇時間。提醒會在你的裝置上觸發。</p>
+      </details>
+      <details>
+        <summary>收不到提醒怎麼辦？</summary>
+        <p>確認項目已開啟提醒，並檢查裝置通知權限、專注模式、勿擾模式、低耗電模式與通知設定。</p>
+      </details>
+      <details>
+        <summary>如何查看日曆與歷程？</summary>
+        <p>在項目詳情可查看完成日期、目前連續記錄、完成總次數和每日備註。</p>
+      </details>
+      <details>
+        <summary>如何結束或重新開啟項目？</summary>
+        <p>在項目詳情可結束不再使用的項目。如果是誤操作，也可以重新開啟項目。</p>
+      </details>
+      <details>
+        <summary>為什麼無法新增項目？</summary>
+        <p>免費版最多可同時保留 2 個進行中的項目。你可以結束一個項目並保留歷程，或升級 Pro 使用不限數量的項目。</p>
+      </details>
 
-    <li>
-      <strong>如何取消今天完成：</strong>进入项目详情页，在“今天已经完成”区域可以取消当天完成记录。
-      <br />
-      <span class="en"><strong>How do I undo today’s completion?</strong> Open the project details screen and use the completed-today section to undo today’s record.</span>
-    </li>
+      <h3>專注計時</h3>
+      <details>
+        <summary>如何開始專注？</summary>
+        <p>開啟「專注」，點選「調整時間」，選擇預設時間或輸入 1 至 180 分鐘。選好模式後點選「開始專注」。也可儲存常用時間。</p>
+      </details>
+      <details>
+        <summary>兩種專注模式有什麼不同？</summary>
+        <p>「連續專注」無法暫停，計時結束前離開 App 或鎖定螢幕就會中止。「靈活專注」可暫停及繼續，未暫停時離開 App 或鎖定螢幕仍會計時。</p>
+      </details>
+      <details>
+        <summary>免費版可以專注幾次？</summary>
+        <p>免費版可完成 15 次專注。提前結束或中斷而未完成的專注不會扣除次數。用完後仍可查看歷程，開始新的專注需要 Pro。</p>
+      </details>
+      <details>
+        <summary>在哪裡查看專注統計與歷程？</summary>
+        <p>完成專注後，在「統計」→「專注統計」查看近 7 天、本月與累計完成次數，點選「專注記錄」查看明細。專注記錄儲存在這部裝置。</p>
+      </details>
 
-    <li>
-      <strong>如何设置提醒：</strong>进入项目详情页，开启每日提醒并选择提醒时间。提醒会在你的设备本地触发。
-      <br />
-      <span class="en"><strong>How do I set reminders?</strong> Open the project details screen, enable daily reminders, and choose a time. Reminders are triggered locally on your device.</span>
-    </li>
+      <h3>主畫面小工具</h3>
+      <details>
+        <summary>如何加入小工具並選擇項目？</summary>
+        <p>按住主畫面空白處，開啟小工具清單，搜尋「極點打卡」並加入。再按住小工具進行編輯，即可選擇項目與順序。小、中、大尺寸分別最多顯示 1、3、5 個項目。</p>
+      </details>
+      <details>
+        <summary>如何用小工具打卡？</summary>
+        <p>「快速打卡」可在小工具直接完成。「備註打卡」的備註按鈕會開啟 App，讓你完成打卡並填寫備註。</p>
+      </details>
+      <details>
+        <summary>為什麼小工具沒有顯示某個項目？</summary>
+        <p>小工具只顯示進行中的項目。開啟「Face ID 隱私鎖」後，會隱藏標為「使用隱私鎖保護」的項目，相關提醒也不會顯示項目名稱。如需顯示某個項目，可在其詳情關閉「使用隱私鎖保護」。</p>
+      </details>
 
-    <li>
-      <strong>提醒没有出现怎么办：</strong>请确认系统通知权限已开启，并检查专注模式、勿扰模式、低电量模式或系统通知设置是否限制了提醒。
-      <br />
-      <span class="en"><strong>What if reminders do not appear?</strong> Please make sure notification permission is enabled, and check Focus mode, Do Not Disturb, Low Power Mode, and system notification settings.</span>
-    </li>
+      <h3>統計</h3>
+      <details>
+        <summary>統計頁面可以看什麼？</summary>
+        <p>免費版可查看本月概況、各項目的每週比較、目標進度和近 7 天的打卡趨勢。Pro 提供指定期間的趨勢和排行、項目頻率分布與連續記錄。</p>
+      </details>
+      <details>
+        <summary>如何查看指定日期範圍的趨勢？</summary>
+        <p>Pro 使用者可在「統計」的「打卡趨勢」開啟日期選單，選擇預設範圍，或點選「自訂日期」設定開始與結束日期。</p>
+      </details>
+      <details>
+        <summary>如何儲存統計圖片？</summary>
+        <p>Pro 使用者可在統計頁點選「將統計圖片儲存至「照片」」儲存整頁圖片。裝置可能會要求允許儲存至「照片」。</p>
+      </details>
 
-    <li>
-      <strong>如何查看日历和历史记录：</strong>进入项目详情页，可以查看该项目的完成日期、当前连续、总完成次数和当日备注。
-      <br />
-      <span class="en"><strong>How do I view the calendar and history?</strong> Open the project details screen to view completed dates, current streak, total completions, and day notes.</span>
-    </li>
+      <h3>Pro 與購買</h3>
+      <details>
+        <summary>如何升級 Pro？</summary>
+        <p>在 App 中選擇升級，透過 App Store 內購買解鎖 Pro。付款與退款由 Apple App Store 處理。</p>
+      </details>
+      <details>
+        <summary>如何回復購買項目？</summary>
+        <p>曾購買 Pro 的使用者可在升級區點選「回復購買項目」。請使用當初購買的同一個 Apple 帳號。</p>
+      </details>
+      <details>
+        <summary>Pro 包含哪些功能？</summary>
+        <p>不限項目及專注次數、CSV 匯出、iCloud 私人備份、Face ID 隱私鎖、進階統計和儲存統計圖片。</p>
+      </details>
+      <details>
+        <summary>如何匯出 CSV？</summary>
+        <p>Pro 使用者可在「設定」→「進階功能」選擇「匯出 CSV」。App 會產生兩個檔案，分別包含打卡項目與記錄、統計結果。可透過分享選單儲存或傳送。</p>
+      </details>
 
-    <li>
-      <strong>洞察页面可以看什么：</strong>免费用户可以查看总览和近 7 天趋势。升级 Pro 后可以查看更完整的趋势、排行、连续记录、项目结构、建议和需要关注的项目。
-      <br />
-      <span class="en"><strong>What can I see in Insights?</strong> Free users can view the overview and recent 7-day trend. Pro users can unlock deeper trends, rankings, streaks, project mix, advice, and items that need attention.</span>
-    </li>
+      <h3>語言、備份與隱私</h3>
+      <details>
+        <summary>如何切換 App 語言？</summary>
+        <p>到「設定」→「語言」，選擇想使用的語言，也可選擇「跟隨系統」。</p>
+      </details>
+      <details>
+        <summary>iCloud 私人備份如何運作？</summary>
+        <p>開啟後，資料可能透過你自己的 Apple iCloud 帳號在裝置之間同步。我們無法讀取或管理你的 iCloud 資料。</p>
+      </details>
+      <details>
+        <summary>Face ID 隱私鎖會儲存生物辨識資料嗎？</summary>
+        <p>不會。Face ID 或 Touch ID 由 iOS 驗證，App 不會存取或儲存你的生物辨識資料。</p>
+      </details>
+      <details>
+        <summary>資料會上傳到伺服器嗎？</summary>
+        <p>預設情況下，你的打卡項目、記錄、備註和統計資料儲存在裝置上。本 App 無須註冊帳號，也不使用自有伺服器儲存你的打卡內容。</p>
+      </details>
 
-    <li>
-      <strong>如何保存洞察图片：</strong>Pro 用户可以在洞察页保存整页洞察图到相册。保存时可能需要照片保存权限。
-      <br />
-      <span class="en"><strong>How do I save an insights image?</strong> Pro users can save the full insights page to Photos. Photo Library save permission may be required.</span>
-    </li>
+      <h2>問題回饋</h2>
+      <p>如果購買或回復購買、提醒、iCloud 同步、CSV 匯出、Face ID 隱私鎖或統計圖片儲存出現問題，請透過電子郵件與我們聯絡。</p>
 
-    <li>
-      <strong>如何结束或重新开启项目：</strong>进入项目详情页，可以结束不再使用的项目；如果误操作，也可以重新开启。
-      <br />
-      <span class="en"><strong>How do I end or reopen a project?</strong> Open the project details screen to end a project you no longer use. If it was ended by mistake, you can reopen it.</span>
-    </li>
+      <h2>隱私權政策</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#zh-Hant-TW" hreflang="zh-Hant-TW">查看隱私權政策</a></p>
+      <footer>© 極點打卡</footer>
+    </article>
 
-    <li>
-      <strong>如何升级 Pro：</strong>在 App 内的升级入口通过 App Store 内购解锁 Pro 功能。付款和退款由 Apple App Store 处理。
-      <br />
-      <span class="en"><strong>How do I upgrade to Pro?</strong> Use the upgrade option in the App to unlock Pro through App Store in-app purchase. Payments and refunds are handled by Apple App Store.</span>
-    </li>
+    <article id="zh-Hant-HK" lang="zh-Hant-HK" data-language-label="選擇語言">
+      <h1>極點打卡技術支援</h1>
+      <p class="date">更新日期：<time datetime="2026-12-11">2026 年 12 月 11 日</time></p>
+      <p>多謝你使用「極點打卡」（英文名稱：Jidian Check）。如遇到問題或有功能建議，可先查看常見問題或聯絡我們。</p>
 
-    <li>
-      <strong>如何恢复购买：</strong>如果你已经购买 Pro，可以在升级区域点击恢复购买。请确认使用的是购买时的同一个 Apple ID。
-      <br />
-      <span class="en"><strong>How do I restore purchases?</strong> If you already purchased Pro, tap Restore Purchases in the upgrade area. Please make sure you are using the same Apple ID used for the purchase.</span>
-    </li>
+      <h2>聯絡我們</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>請在電郵中提供裝置型號、iOS 或 iPadOS 版本、App 版本、出現問題的畫面，以及重現問題的步驟，方便我們跟進。</p>
+      <p>也可以在 App 的「設定」→「意見」選擇「撰寫電郵」或「複製電郵地址」。</p>
 
-    <li>
-      <strong>Pro 包含哪些功能：</strong>Pro 包含无限项目、CSV 数据导出、iCloud 私有备份、Face ID 隐私锁、高级统计和保存洞察图片等功能。
-      <br />
-      <span class="en"><strong>What does Pro include?</strong> Pro includes unlimited projects, CSV export, iCloud private backup, Face ID privacy lock, advanced stats, and saving insights images.</span>
-    </li>
+      <h2>常見問題</h2>
+      <h3>打卡及提醒</h3>
+      <details>
+        <summary>如何建立打卡項目？</summary>
+        <p>點按新增按鈕，輸入名稱，選擇顏色，再設定打卡方式與頻率。圖示會依項目名稱自動配對。</p>
+      </details>
+      <details>
+        <summary>快速打卡和備註打卡有什麼不同？</summary>
+        <p>「快速打卡」適合喝水、早睡等點按即可完成的習慣。「備註打卡」適合運動、學習等需要留下備註的項目。</p>
+      </details>
+      <details>
+        <summary>如何完成今日打卡？</summary>
+        <p>在「今日」頁面點按項目左側的圓圈。使用「備註打卡」的項目完成後可以填寫備註。</p>
+      </details>
+      <details>
+        <summary>如何查看或編輯備註？</summary>
+        <p>進入項目詳情，在日曆上選擇日期，再到下方的「當日記錄」查看、新增或編輯備註。</p>
+      </details>
+      <details>
+        <summary>如何取消今天的打卡？</summary>
+        <p>進入項目詳情，在「今日已完成」區塊點按「取消今日打卡」。</p>
+      </details>
+      <details>
+        <summary>如何補打卡或取消補打卡？</summary>
+        <p>進入進行中的項目，在日曆選擇過去的日期，然後在「當日記錄」點按「補打卡」或「取消補打卡」。未來的日期無法打卡，已結束項目的記錄只能查看。</p>
+      </details>
+      <details>
+        <summary>如何設定提醒？</summary>
+        <p>在項目詳情開啟「每日提醒」並選擇時間。提醒會在你的裝置上觸發。</p>
+      </details>
+      <details>
+        <summary>收不到提醒怎麼辦？</summary>
+        <p>確認項目已開啟提醒，並檢查裝置通知權限、專注模式、勿擾模式、低電量模式與通知設定。</p>
+      </details>
+      <details>
+        <summary>如何查看日曆與記錄？</summary>
+        <p>在項目詳情可查看完成日期、目前連續記錄、完成總次數和每日備註。</p>
+      </details>
+      <details>
+        <summary>如何結束或重新啟用項目？</summary>
+        <p>可在項目詳情結束不再使用的項目。如果不小心結束，也可重新啟用。</p>
+      </details>
+      <details>
+        <summary>為什麼無法新增項目？</summary>
+        <p>免費版最多可同時保留 2 個進行中的項目。你可以結束一個項目並保留記錄，或升級 Pro 使用不限數量的項目。</p>
+      </details>
 
-    <li>
-      <strong>如何导出 CSV：</strong>Pro 用户可以在 App 内导出打卡数据。导出的文件由你自行保存、分享或备份。
-      <br />
-      <span class="en"><strong>How do I export CSV?</strong> Pro users can export check-in data in the App. Exported files are saved, shared, or backed up by you.</span>
-    </li>
+      <h3>專注計時</h3>
+      <details>
+        <summary>如何開始專注？</summary>
+        <p>開啟「專注」，點按「調整時間」，選擇預設時間或輸入 1 至 180 分鐘。選好模式後點按「開始專注」。也可儲存常用時間。</p>
+      </details>
+      <details>
+        <summary>兩種專注模式有什麼不同？</summary>
+        <p>「連續專注」無法暫停，計時結束前離開 App 或鎖定屏幕就會中止。「靈活專注」可暫停及繼續，未暫停時離開 App 或鎖定屏幕仍會計時。</p>
+      </details>
+      <details>
+        <summary>免費版可以專注幾次？</summary>
+        <p>免費版可完成 15 次專注。提前結束或中斷而未完成的專注不會扣除次數。用完後仍可查看記錄，開始新的專注需要 Pro。</p>
+      </details>
+      <details>
+        <summary>在哪裡查看專注統計與記錄？</summary>
+        <p>完成專注後，在「統計」→「專注統計」查看近 7 天、本月與累計完成次數，點按「專注記錄」查看明細。專注記錄儲存在這部裝置。</p>
+      </details>
 
-    <li>
-      <strong>iCloud 私有备份如何工作：</strong>开启后，数据可能通过你自己的 Apple iCloud 账户在设备之间同步。我们无法读取或管理你的 iCloud 数据。
-      <br />
-      <span class="en"><strong>How does iCloud private backup work?</strong> When enabled, data may sync across your devices through your own Apple iCloud account. We cannot read or manage your iCloud data.</span>
-    </li>
+      <h3>主畫面小工具</h3>
+      <details>
+        <summary>如何加入小工具及選擇項目？</summary>
+        <p>按住主畫面空白位置，開啟小工具列表，搜尋並加入「極點打卡」。加入後可按住小工具並編輯，選擇要顯示的項目及次序。小、中、大尺寸分別最多顯示 1、3、5 個項目。</p>
+      </details>
+      <details>
+        <summary>如何用小工具打卡？</summary>
+        <p>「快速打卡」可在小工具直接完成。「備註打卡」的備註按鈕會開啟 App，讓你完成打卡並填寫備註。</p>
+      </details>
+      <details>
+        <summary>為什麼小工具沒有顯示某個項目？</summary>
+        <p>小工具只顯示進行中的項目。開啟「Face ID 私隱鎖」後，會隱藏標為「使用私隱鎖保護」的項目，相關提醒也不會顯示項目名稱。如需顯示某個項目，可在其詳情關閉「使用私隱鎖保護」。</p>
+      </details>
 
-    <li>
-      <strong>Face ID 隐私锁会保存面容数据吗：</strong>不会。Face ID 或 Touch ID 验证由 iOS 系统完成，App 不会获取或保存你的生物识别数据。
-      <br />
-      <span class="en"><strong>Does Face ID privacy lock store biometric data?</strong> No. Face ID or Touch ID authentication is handled by iOS. The App does not access or store your biometric data.</span>
-    </li>
+      <h3>統計</h3>
+      <details>
+        <summary>統計頁面可以看什麼？</summary>
+        <p>免費版可查看本月概況、各項目的每週比較、目標進度和近 7 天的打卡趨勢。Pro 提供指定期間的趨勢和排行、項目頻率分布與連續記錄。</p>
+      </details>
+      <details>
+        <summary>如何查看指定日期範圍的趨勢？</summary>
+        <p>Pro 用戶可在「統計」的「打卡趨勢」開啟日期選單，選擇預設範圍，或點按「自訂日期」設定開始與結束日期。</p>
+      </details>
+      <details>
+        <summary>如何儲存統計圖片？</summary>
+        <p>Pro 用戶可在統計頁點按「將統計圖片儲存至「相片」」儲存整頁圖片。裝置可能會要求允許儲存到「相片」。</p>
+      </details>
 
-    <li>
-      <strong>数据是否会上传到服务器：</strong>默认情况下，你的打卡项目、记录、备注和统计数据保存在本地设备。我们不要求注册账号，也不使用自有服务器保存你的打卡内容。
-      <br />
-      <span class="en"><strong>Will my data be uploaded to a server?</strong> By default, your projects, records, notes, and statistics are stored locally on your device. We do not require account registration and do not use our own server to store your check-in content.</span>
-    </li>
+      <h3>Pro 及購買</h3>
+      <details>
+        <summary>如何升級 Pro？</summary>
+        <p>在 App 中選擇升級，透過 App Store 內購買解鎖 Pro。付款與退款由 Apple App Store 處理。</p>
+      </details>
+      <details>
+        <summary>如何還原購買項目？</summary>
+        <p>曾購買 Pro 的用戶可在升級區點按「還原購買項目」。請使用當初購買的同一個 Apple 帳戶。</p>
+      </details>
+      <details>
+        <summary>Pro 包含哪些功能？</summary>
+        <p>不限項目及專注次數、CSV 匯出、iCloud 私人備份、Face ID 私隱鎖、進階統計和儲存統計圖片。</p>
+      </details>
+      <details>
+        <summary>如何匯出 CSV？</summary>
+        <p>Pro 用戶可在「設定」→「進階功能」選擇「匯出 CSV」。App 會產生兩個檔案，分別包含打卡項目與記錄、統計資料。可透過分享選單儲存或傳送。</p>
+      </details>
 
-    <li>
-      <strong>如何切换语言：</strong>你可以在设置页面选择语言，也可以跟随系统语言。
-      <br />
-      <span class="en"><strong>How do I change the language?</strong> You can choose a language in Settings or let the App follow the system language.</span>
-    </li>
-  </ul>
+      <h3>語言、備份及私隱</h3>
+      <details>
+        <summary>如何切換 App 語言？</summary>
+        <p>到「設定」→「語言」，選擇想使用的語言，也可選擇「跟隨系統設定」。</p>
+      </details>
+      <details>
+        <summary>iCloud 私人備份如何運作？</summary>
+        <p>開啟後，資料可能透過你自己的 Apple iCloud 帳戶在裝置之間同步。我們無法讀取或管理你的 iCloud 資料。</p>
+      </details>
+      <details>
+        <summary>Face ID 私隱鎖會儲存生物辨識資料嗎？</summary>
+        <p>不會。Face ID 或 Touch ID 由 iOS 驗證，App 不會存取或儲存你的生物辨識資料。</p>
+      </details>
+      <details>
+        <summary>資料會上傳到伺服器嗎？</summary>
+        <p>預設情況下，你的打卡項目、記錄、備註和統計資料儲存在裝置上。本 App 無須註冊帳戶，也不使用自有伺服器儲存你的打卡內容。</p>
+      </details>
 
-  <h2>问题反馈 / Feedback</h2>
+      <h2>問題回報</h2>
+      <p>如果購買或還原購買、提醒、iCloud 同步、CSV 匯出、Face ID 私隱鎖或統計圖片儲存出現問題，請透過電郵與我們聯絡。</p>
 
-  <p>
-    如果你遇到购买或恢复购买失败、提醒不触发、iCloud 同步异常、CSV 导出失败、Face ID 隐私锁无法使用、洞察图片保存失败等问题，请通过邮箱联系我们。
-  </p>
+      <h2>私隱政策</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#zh-Hant-HK" hreflang="zh-Hant-HK">查看私隱政策</a></p>
+      <footer>© 極點打卡</footer>
+    </article>
 
-  <p class="en">
-    If purchase or restore purchase fails, reminders do not trigger, iCloud sync does not work, CSV export fails, Face ID privacy lock is unavailable, or saving insights images does not work, please contact us by email.
-  </p>
+    <article id="en" lang="en" data-language-label="Choose language">
+      <h1>Jidian Check Support</h1>
+      <p class="date">Last updated: <time datetime="2026-12-11">December 11, 2026</time></p>
+      <p>Thank you for using Jidian Check. If you encounter an issue or would like to share feedback, this page provides common help topics and contact information.</p>
 
-  <h2>隐私政策 / Privacy Policy</h2>
+      <h2>Contact us</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>To help us investigate faster, please include your device model, iOS or iPadOS version, App version, the screen where the issue happened, and the steps to reproduce the issue.</p>
+      <p>You can also open Settings → Feedback in the app and choose Write email or Copy email address.</p>
 
-  <p>
-    你可以查看「极点打卡」隐私政策：
-    <a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html">点击查看隐私政策</a>
-  </p>
+      <h2>Frequently asked questions</h2>
+      <h3>Check-ins and reminders</h3>
+      <details>
+        <summary>How do I create a check-in project?</summary>
+        <p>Tap the add button, enter a project name, choose a color, then set the check-in style and frequency. The icon is matched automatically based on the project name.</p>
+      </details>
+      <details>
+        <summary>What is the difference between Quick check-in and Record check-in?</summary>
+        <p>Quick check-in is for simple habits such as drinking water or going to bed early. Record check-in is for projects where you may want to add a note, such as workouts, study, or reviews.</p>
+      </details>
+      <details>
+        <summary>How do I check in for today?</summary>
+        <p>On the Today tab, tap the circle next to a project. For a Record check-in project, you can add a note after you check in.</p>
+      </details>
+      <details>
+        <summary>How do I view or edit notes?</summary>
+        <p>In the project details, choose a date on the calendar. Use the Day record section below to view, add, or edit the note.</p>
+      </details>
+      <details>
+        <summary>How do I undo today’s completion?</summary>
+        <p>Open the project details and tap Undo today in the Completed today section.</p>
+      </details>
+      <details>
+        <summary>How do I add or undo a check-in for a past date?</summary>
+        <p>Open an active project and select a past date on its calendar. In Day record, tap Make up check-in, or tap Undo make-up if it is already complete. Only today and past dates can be checked in. Records for ended projects are read-only.</p>
+      </details>
+      <details>
+        <summary>How do I set reminders?</summary>
+        <p>Open the project details screen, enable daily reminders, and choose a time. Reminders are triggered locally on your device.</p>
+      </details>
+      <details>
+        <summary>What if reminders do not appear?</summary>
+        <p>Please make sure notification permission is enabled, and check Focus mode, Do Not Disturb, Low Power Mode, and system notification settings.</p>
+      </details>
+      <details>
+        <summary>How do I view the calendar and history?</summary>
+        <p>Open the project details screen to view completed dates, current streak, total completions, and day notes.</p>
+      </details>
+      <details>
+        <summary>How do I end or reopen a project?</summary>
+        <p>Open the project details screen to end a project you no longer use. If it was ended by mistake, you can reopen it.</p>
+      </details>
+      <details>
+        <summary>Why can’t I create another project?</summary>
+        <p>The free version supports up to two active projects at a time. End a project to keep its history and free up a slot, or upgrade to Pro for unlimited projects.</p>
+      </details>
 
-  <p class="en">
-    You can view the Privacy Policy for Jidian Habit Tracker here:
-    <a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html">View Privacy Policy</a>
-  </p>
+      <h3>Focus</h3>
+      <details>
+        <summary>How do I start a focus session?</summary>
+        <p>Open Focus, tap Change duration, then choose a preset or enter 1 to 180 minutes. Select a mode and tap Start focus. You can save a duration you use often.</p>
+      </details>
+      <details>
+        <summary>What is the difference between Continuous and Flexible focus?</summary>
+        <p>Continuous cannot be paused. Leaving the app or locking the screen before the timer finishes ends the session. Flexible can be paused and resumed. While unpaused, the timer keeps running if you leave the app or lock the screen.</p>
+      </details>
+      <details>
+        <summary>How many focus sessions are free?</summary>
+        <p>You can complete 15 focus sessions for free. Sessions that end early or are interrupted before completion do not use a free session. After the free sessions are used, your history remains available, and starting a new session requires Pro.</p>
+      </details>
+      <details>
+        <summary>Where can I see my focus stats and history?</summary>
+        <p>After completing a session, go to Insights → Focus stats to see completions over the last 7 days, this month, and all time. Tap Focus history for individual sessions. Focus history is stored on the current device.</p>
+      </details>
 
-  <p class="footer">
-    © 极点打卡 / Jidian Habit Tracker
-  </p>
+      <h3>Home Screen widgets</h3>
+      <details>
+        <summary>How do I add the widget and choose projects?</summary>
+        <p>Touch and hold an empty area on the Home Screen, open the widget gallery, find Jidian Check, and add it. Touch and hold the added widget to edit its projects and their order. The small, medium, and large sizes show up to 1, 3, and 5 projects respectively.</p>
+      </details>
+      <details>
+        <summary>How do I check in from the widget?</summary>
+        <p>You can complete Quick check-in projects from the widget. For Record check-in projects, the note button opens the app, where you can check in and add a note.</p>
+      </details>
+      <details>
+        <summary>Why is a project missing from the widget?</summary>
+        <p>The widget shows active projects. When Face ID privacy lock is on, projects marked Require privacy lock are hidden, and reminders hide their names. To show a particular project in the widget, turn off Require privacy lock in its details.</p>
+      </details>
+
+      <h3>Insights</h3>
+      <details>
+        <summary>What can I see in Insights?</summary>
+        <p>Free users can see the monthly overview, weekly project comparisons, goal progress, and the last 7 days of check-in trends. Pro adds trends and rankings for a selected date range, frequency breakdowns, and streaks.</p>
+      </details>
+      <details>
+        <summary>How do I view trends for a specific date range?</summary>
+        <p>With Pro, open Insights and use the date menu in Check-in trend. Choose a preset or select Custom dates to set the start and end dates.</p>
+      </details>
+      <details>
+        <summary>How do I save an insights image?</summary>
+        <p>Pro users can save the full insights page to Photos. Photo Library save permission may be required.</p>
+      </details>
+
+      <h3>Pro and purchases</h3>
+      <details>
+        <summary>How do I upgrade to Pro?</summary>
+        <p>Use the upgrade option in the App to unlock Pro through App Store in-app purchase. Payments and refunds are handled by Apple App Store.</p>
+      </details>
+      <details>
+        <summary>How do I restore a purchase?</summary>
+        <p>If you already purchased Pro, tap Restore purchase in the upgrade area. Use the same Apple Account as you did for the purchase.</p>
+      </details>
+      <details>
+        <summary>What does Pro include?</summary>
+        <p>Pro includes unlimited projects and focus sessions, CSV export, iCloud private backup, Face ID privacy lock, advanced statistics, and saving insights images.</p>
+      </details>
+      <details>
+        <summary>How do I export CSV files?</summary>
+        <p>With Pro, go to Settings → Pro features and select Export CSV. The app creates two files, one for projects and check-in records and one for insights. Use the share menu to save or send them.</p>
+      </details>
+
+      <h3>Language, backups, and privacy</h3>
+      <details>
+        <summary>How do I change the app language?</summary>
+        <p>Go to Settings → Language. Choose a language or select Follow System.</p>
+      </details>
+      <details>
+        <summary>How does iCloud private backup work?</summary>
+        <p>When enabled, data may sync across your devices through your own Apple iCloud account. We cannot read or manage your iCloud data.</p>
+      </details>
+      <details>
+        <summary>Does Face ID privacy lock store biometric data?</summary>
+        <p>No. Face ID or Touch ID authentication is handled by iOS. The App does not access or store your biometric data.</p>
+      </details>
+      <details>
+        <summary>Will my data be uploaded to a server?</summary>
+        <p>By default, your projects, records, notes, and statistics are stored locally on your device. We do not require account registration and do not use our own server to store your check-in content.</p>
+      </details>
+
+      <h2>Feedback</h2>
+      <p>If purchase or restore purchase fails, reminders do not trigger, iCloud sync does not work, CSV export fails, Face ID privacy lock is unavailable, or saving insights images does not work, please contact us by email.</p>
+
+      <h2>Privacy policy</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#en" hreflang="en">View the privacy policy</a></p>
+      <footer>© Jidian Check</footer>
+    </article>
+
+    <article id="ja" lang="ja" data-language-label="言語の選択">
+      <h1>Jidian Check サポート</h1>
+      <p class="date">最終更新日：<time datetime="2026-12-11">2026年12月11日</time></p>
+      <p>「Jidian Check」をご利用いただきありがとうございます。使い方でお困りの場合や機能のご要望がある場合は、よくある質問をご覧いただくか、お問い合わせください。</p>
+
+      <h2>お問い合わせ</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>お問い合わせの際は、端末の機種、iOSまたはiPadOSのバージョン、アプリのバージョン、問題が起きた画面、再現手順をお知らせください。</p>
+      <p>アプリの「設定」→「ご意見・ご要望」から「メールを書く」または「メールアドレスをコピー」を選ぶこともできます。</p>
+
+      <h2>よくある質問</h2>
+      <h3>習慣の記録とリマインダー</h3>
+      <details>
+        <summary>習慣項目はどうやって作成しますか？</summary>
+        <p>追加ボタンをタップし、項目名、色、記録方法、頻度を設定します。アイコンは項目名に応じて自動で設定されます。</p>
+      </details>
+      <details>
+        <summary>ワンタップ記録とメモ付き記録の違いは何ですか？</summary>
+        <p>「ワンタップ記録」は水を飲む、早寝するなど、タップ1回で完了できる習慣向けです。「メモ付き記録」は運動や勉強など、メモを残したい習慣向けです。</p>
+      </details>
+      <details>
+        <summary>今日の習慣を完了するには？</summary>
+        <p>「今日」画面で項目の左側にある丸をタップします。「メモ付き記録」の項目は、完了後にメモを入力できます。</p>
+      </details>
+      <details>
+        <summary>メモを確認・編集するには？</summary>
+        <p>習慣の詳細画面を開き、カレンダーで日付を選びます。下の「この日の記録」でメモを確認、追加、編集できます。</p>
+      </details>
+      <details>
+        <summary>今日の完了を取り消すには？</summary>
+        <p>習慣の詳細画面で「今日は完了済み」の欄にある「今日の完了を取り消す」をタップします。</p>
+      </details>
+      <details>
+        <summary>過去の日付に完了を記録したり、取り消したりするには？</summary>
+        <p>進行中の習慣のカレンダーで過去の日付を選びます。「この日の記録」で「この日を完了にする」をタップします。完了済みなら「完了を取り消す」を選べます。未来の日付には記録できず、終了した習慣の記録は閲覧のみです。</p>
+      </details>
+      <details>
+        <summary>リマインダーを設定するには？</summary>
+        <p>習慣の詳細画面で「毎日のリマインダー」をオンにし、時刻を選びます。通知はお使いの端末で行われます。</p>
+      </details>
+      <details>
+        <summary>リマインダーが表示されない場合は？</summary>
+        <p>習慣のリマインダーと端末の通知が有効か確認してください。集中モード、おやすみモード、低電力モード、通知設定もご確認ください。</p>
+      </details>
+      <details>
+        <summary>カレンダーと履歴はどこで確認できますか？</summary>
+        <p>習慣の詳細画面で完了日、現在の連続記録、累計完了回数、日ごとのメモを確認できます。</p>
+      </details>
+      <details>
+        <summary>習慣を終了・再開するには？</summary>
+        <p>習慣の詳細画面で、使わなくなった習慣を終了できます。誤って終了した場合は再開できます。</p>
+      </details>
+      <details>
+        <summary>習慣を追加できないのはなぜですか？</summary>
+        <p>無料版で同時に使える習慣は2件までです。習慣を終了すると履歴を残したまま枠を空けられます。Proでは件数の制限がなくなります。</p>
+      </details>
+
+      <h3>集中タイマー</h3>
+      <details>
+        <summary>集中を始めるには？</summary>
+        <p>「集中」を開き、「時間を変更」で既定の時間を選ぶか、1〜180分を入力します。モードを選んで「集中を始める」をタップします。よく使う時間も保存できます。</p>
+      </details>
+      <details>
+        <summary>2つの集中モードの違いは何ですか？</summary>
+        <p>「連続モード」は一時停止できません。タイマーが終了する前にアプリを離れたり画面をロックしたりすると中断されます。「一時停止可」では一時停止と再開ができ、一時停止していなければ、アプリを離れたり画面をロックしたりしても計測が続きます。</p>
+      </details>
+      <details>
+        <summary>無料で集中できるのは何回ですか？</summary>
+        <p>無料版では集中を15回完了できます。途中で終了したり中断されたりして未完了の回は、無料回数を消費しません。使い切った後も履歴を確認でき、新しい集中を始めるにはProが必要です。</p>
+      </details>
+      <details>
+        <summary>集中の統計や履歴はどこで確認できますか？</summary>
+        <p>集中を完了した後、「統計」→「集中の統計」で過去7日間、今月、累計の完了回数を確認できます。「集中の履歴」をタップすると各回の詳細を表示できます。履歴はお使いの端末に保存されます。</p>
+      </details>
+
+      <h3>ホーム画面のウィジェット</h3>
+      <details>
+        <summary>ウィジェットを追加し、表示する習慣を選ぶには？</summary>
+        <p>ホーム画面の何もない場所を長押しし、ウィジェット一覧で「Jidian Check」を探して追加します。追加したウィジェットを長押しして編集すると、習慣と表示順を選べます。小、中、大のサイズで、それぞれ最大1、3、5件を表示できます。</p>
+      </details>
+      <details>
+        <summary>ウィジェットから記録するには？</summary>
+        <p>「ワンタップ記録」の習慣はウィジェット上で完了できます。「メモ付き記録」の場合はメモボタンからアプリを開いて、記録とメモの入力ができます。</p>
+      </details>
+      <details>
+        <summary>ウィジェットに表示されない習慣があるのはなぜですか？</summary>
+        <p>ウィジェットには進行中の習慣が表示されます。「Face IDでロック」がオンの場合、「プライバシーロックで保護」が設定された習慣はウィジェットに表示されず、リマインダーにも名前が表示されません。その習慣を表示するには、詳細画面で「プライバシーロックで保護」をオフにします。</p>
+      </details>
+
+      <h3>統計</h3>
+      <details>
+        <summary>統計画面では何を確認できますか？</summary>
+        <p>無料版では今月の概要、習慣ごとの週の比較、目標の進捗、直近7日間の記録の推移を確認できます。Proでは期間を指定した推移やランキング、頻度の内訳、連続記録も確認できます。</p>
+      </details>
+      <details>
+        <summary>指定した期間の推移を確認するには？</summary>
+        <p>Proでは「統計」の「記録の推移」で日付メニューを開き、既定の期間を選ぶか、「期間を指定」で開始日と終了日を指定できます。</p>
+      </details>
+      <details>
+        <summary>統計画像を保存するには？</summary>
+        <p>Proでは統計画面の「統計画像を「写真」に保存」をタップして全体を画像として保存できます。「写真」への保存許可を求められる場合があります。</p>
+      </details>
+
+      <h3>Proと購入</h3>
+      <details>
+        <summary>Proにアップグレードするには？</summary>
+        <p>アプリ内のアップグレードから、App Storeのアプリ内購入でProを有効にできます。支払いや返金はAppleのApp Storeが処理します。</p>
+      </details>
+      <details>
+        <summary>購入を復元するには？</summary>
+        <p>Proを購入済みの場合は、アップグレード画面で「購入を復元」をタップします。購入時と同じApple Accountを使用してください。</p>
+      </details>
+      <details>
+        <summary>Proにはどのような機能がありますか？</summary>
+        <p>習慣と集中の回数制限の解除、CSV書き出し、iCloudバックアップ、Face IDでのロック、詳細な統計、統計画像の保存が利用できます。</p>
+      </details>
+      <details>
+        <summary>CSVを書き出すには？</summary>
+        <p>Proでは「設定」→「Proの機能」→「CSVを書き出す」を選びます。習慣と記録用、統計用の2ファイルが作成され、共有メニューから保存や送信ができます。</p>
+      </details>
+
+      <h3>言語、バックアップ、プライバシー</h3>
+      <details>
+        <summary>アプリの言語を変更するには？</summary>
+        <p>「設定」→「言語」で使いたい言語を選びます。「システム設定に従う」を選ぶこともできます。</p>
+      </details>
+      <details>
+        <summary>iCloudバックアップはどのように動作しますか？</summary>
+        <p>有効にすると、ご自身のApple iCloudアカウントを通じて端末間でデータが同期される場合があります。当方はiCloudデータを閲覧または管理できません。</p>
+      </details>
+      <details>
+        <summary>Face IDのロック機能は生体認証データを保存しますか？</summary>
+        <p>Face IDやTouch IDによる認証はiOSが行います。アプリが生体認証データにアクセスしたり保存したりすることはありません。</p>
+      </details>
+      <details>
+        <summary>データはサーバーに送信されますか？</summary>
+        <p>習慣、記録、メモ、統計は初期設定で端末内に保存されます。アカウントの登録は不要で、習慣の記録を保存する独自サーバーは使用していません。</p>
+      </details>
+
+      <h2>ご意見・ご要望</h2>
+      <p>購入や復元、リマインダー、iCloud同期、CSVの書き出し、Face IDのロック、統計画像の保存で問題がある場合は、メールでお問い合わせください。</p>
+
+      <h2>プライバシーポリシー</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#ja" hreflang="ja">プライバシーポリシーを見る</a></p>
+      <footer>© Jidian Check</footer>
+    </article>
+
+    <article id="ko" lang="ko" data-language-label="언어 선택">
+      <h1>Jidian Check 고객 지원</h1>
+      <p class="date">최종 수정일: <time datetime="2026-12-11">2026년 12월 11일</time></p>
+      <p>Jidian Check를 이용해 주셔서 감사합니다. 사용에 문제가 있거나 기능을 제안하고 싶다면 자주 묻는 질문을 확인하거나 문의해 주세요.</p>
+
+      <h2>문의하기</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>문의할 때 기기 모델, iOS 또는 iPadOS 버전, 앱 버전, 문제가 발생한 화면, 문제를 재현하는 방법을 알려 주세요.</p>
+      <p>앱의 ‘설정’ → ‘의견 보내기’에서 ‘이메일 쓰기’ 또는 ‘이메일 주소 복사’를 선택할 수도 있습니다.</p>
+
+      <h2>자주 묻는 질문</h2>
+      <h3>습관 기록과 알림</h3>
+      <details>
+        <summary>습관 항목은 어떻게 만드나요?</summary>
+        <p>추가 버튼을 누르고 이름과 색상, 기록 방식, 빈도를 설정하세요. 아이콘은 이름에 따라 자동으로 설정됩니다.</p>
+      </details>
+      <details>
+        <summary>빠른 기록과 메모와 함께 기록의 차이는 무엇인가요?</summary>
+        <p>‘빠른 기록’은 물 마시기나 일찍 자기처럼 한 번 누르면 완료할 수 있는 습관에 적합합니다. ‘메모와 함께 기록’은 운동이나 공부처럼 메모를 남기고 싶은 습관에 적합합니다.</p>
+      </details>
+      <details>
+        <summary>오늘의 습관을 어떻게 완료하나요?</summary>
+        <p>‘오늘’ 화면에서 습관 왼쪽의 원을 누르세요. ‘메모와 함께 기록’ 항목은 완료 후 메모를 작성할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>메모는 어떻게 확인하거나 수정하나요?</summary>
+        <p>습관 상세 화면의 달력에서 날짜를 선택하세요. 아래 ‘이날 기록’에서 메모를 확인하거나 추가, 수정할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>오늘 완료한 기록을 어떻게 취소하나요?</summary>
+        <p>습관 상세 화면의 ‘오늘 완료했어요’ 영역에서 ‘오늘 완료 취소’를 누르세요.</p>
+      </details>
+      <details>
+        <summary>지난 날짜에 기록을 추가하거나 취소하려면 어떻게 하나요?</summary>
+        <p>진행 중인 습관의 달력에서 지난 날짜를 선택하세요. ‘이날 기록’에서 ‘지난 날짜에 완료 기록’을 누르거나, 이미 완료한 날이면 ‘지난 날짜의 완료 취소’을 누르세요. 미래 날짜는 기록할 수 없고, 종료된 습관의 기록은 보기만 가능합니다.</p>
+      </details>
+      <details>
+        <summary>알림은 어떻게 설정하나요?</summary>
+        <p>습관 상세 화면에서 ‘매일 알림’를 켜고 시간을 정하세요. 알림은 기기에서 발생합니다.</p>
+      </details>
+      <details>
+        <summary>알림이 표시되지 않으면 어떻게 하나요?</summary>
+        <p>습관의 알림과 기기의 알림 권한이 켜져 있는지 확인하세요. 집중 모드, 방해 금지 모드, 저전력 모드 및 알림 설정도 확인해 주세요.</p>
+      </details>
+      <details>
+        <summary>달력과 이전 기록은 어디서 보나요?</summary>
+        <p>습관 상세 화면에서 완료 날짜, 현재 연속 기록, 총 완료 횟수 및 날짜별 메모를 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>습관을 종료하거나 다시 시작하려면 어떻게 하나요?</summary>
+        <p>습관 상세 화면에서 더 이상 사용하지 않는 습관을 종료할 수 있습니다. 실수로 종료한 경우 다시 시작할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>습관을 더 추가할 수 없는 이유는 무엇인가요?</summary>
+        <p>무료 버전에서는 진행 중인 습관을 한 번에 2개까지 사용할 수 있습니다. 습관을 종료하면 기존 기록을 유지하면서 자리를 확보할 수 있습니다. Pro에서는 항목 수에 제한이 없습니다.</p>
+      </details>
+
+      <h3>집중 타이머</h3>
+      <details>
+        <summary>집중을 어떻게 시작하나요?</summary>
+        <p>‘집중’에서 ‘시간 변경’을 누르세요. 기본 시간 옵션을 고르거나 1~180분을 입력할 수 있습니다. 모드를 고르고 ‘집중 시작’을 누르세요. 자주 쓰는 시간은 저장할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>두 가지 집중 모드의 차이는 무엇인가요?</summary>
+        <p>‘연속 집중’은 일시 정지할 수 없으며, 타이머가 끝나기 전에 앱을 나가거나 화면을 잠그면 종료됩니다. ‘자유 집중’은 일시 정지 후 재개할 수 있으며, 정지하지 않았다면 앱을 나가거나 화면을 잠가도 타이머가 계속 작동합니다.</p>
+      </details>
+      <details>
+        <summary>무료 집중은 몇 번 할 수 있나요?</summary>
+        <p>무료 버전에서는 집중을 15회 완료할 수 있습니다. 완료 전에 종료되거나 중단된 세션은 무료 횟수에서 차감되지 않습니다. 무료 횟수를 모두 사용해도 기록은 볼 수 있으며, 새 세션을 시작하려면 Pro가 필요합니다.</p>
+      </details>
+      <details>
+        <summary>집중 통계와 기록은 어디에서 보나요?</summary>
+        <p>집중을 완료한 후 ‘통계’ → ‘집중 통계’에서 최근 7일, 이번 달, 전체 완료 횟수를 볼 수 있습니다. ‘집중 기록’를 누르면 개별 기록을 확인할 수 있습니다. 집중 기록은 현재 기기에 저장됩니다.</p>
+      </details>
+
+      <h3>홈 화면 위젯</h3>
+      <details>
+        <summary>위젯을 추가하고 표시할 습관을 고르려면 어떻게 하나요?</summary>
+        <p>홈 화면의 빈 곳을 길게 누르고 위젯 목록에서 Jidian Check를 찾아 추가하세요. 추가한 위젯을 길게 눌러 편집하면 표시할 습관과 순서를 고를 수 있습니다. 작은 크기에는 1개, 중간에는 3개, 큰 크기에는 5개까지 표시됩니다.</p>
+      </details>
+      <details>
+        <summary>위젯에서 어떻게 기록하나요?</summary>
+        <p>‘빠른 기록’ 습관은 위젯에서 바로 완료할 수 있습니다. ‘메모와 함께 기록’ 습관의 메모 버튼을 누르면 앱이 열리고, 여기에서 기록하고 메모를 작성할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>위젯에 일부 습관이 표시되지 않는 이유는 무엇인가요?</summary>
+        <p>위젯에는 진행 중인 습관이 표시됩니다. ‘Face ID 잠금’이 켜져 있으면 ‘잠금으로 보호’을 설정한 습관은 위젯에 표시되지 않으며 알림에도 이름이 표시되지 않습니다. 특정 습관을 위젯에 표시하려면 상세 화면에서 ‘잠금으로 보호’을 끄세요.</p>
+      </details>
+
+      <h3>통계</h3>
+      <details>
+        <summary>통계 화면에서 무엇을 볼 수 있나요?</summary>
+        <p>무료 버전에서는 이번 달 요약, 습관별 주간 비교, 목표 진행률 및 최근 7일간의 완료 추이를 볼 수 있습니다. Pro에서는 선택한 기간의 추이와 순위, 빈도별 분포 및 연속 기록도 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>특정 기간의 추이는 어떻게 확인하나요?</summary>
+        <p>Pro 사용자는 ‘통계’의 ‘완료 추이’에서 날짜 메뉴를 열고 기본 기간을 선택하거나 ‘날짜 직접 선택’에서 시작일과 종료일을 지정할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>통계 이미지는 어떻게 저장하나요?</summary>
+        <p>Pro 사용자는 통계 화면에서 ‘통계 이미지를 사진 앱에 저장’를 눌러 전체 화면을 이미지로 저장할 수 있습니다. 사진 앱에 저장할 권한이 필요할 수 있습니다.</p>
+      </details>
+
+      <h3>Pro 및 구입</h3>
+      <details>
+        <summary>Pro로 어떻게 업그레이드하나요?</summary>
+        <p>앱에서 업그레이드를 선택하고 App Store 앱 내 구입으로 Pro를 이용할 수 있습니다. 결제와 환불은 Apple App Store에서 처리합니다.</p>
+      </details>
+      <details>
+        <summary>구입 항목을 어떻게 복원하나요?</summary>
+        <p>이미 Pro를 구입했다면 업그레이드 화면에서 ‘구입 항목 복원’을 선택하세요. 구입할 때 사용한 것과 동일한 Apple 계정인지 확인하세요.</p>
+      </details>
+      <details>
+        <summary>Pro에는 어떤 기능이 있나요?</summary>
+        <p>습관 항목과 집중 횟수 제한 해제, CSV 내보내기, iCloud 비공개 백업, Face ID 잠금, 고급 통계 및 통계 이미지 저장을 이용할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>CSV 파일은 어떻게 내보내나요?</summary>
+        <p>Pro 사용자는 ‘설정’ → ‘Pro 기능’ → ‘CSV 내보내기’을 선택하세요. 습관과 기록, 통계에 대한 파일이 각각 생성됩니다. 공유 메뉴에서 저장하거나 보낼 수 있습니다.</p>
+      </details>
+
+      <h3>언어, 백업 및 개인정보</h3>
+      <details>
+        <summary>앱 언어는 어떻게 바꾸나요?</summary>
+        <p>‘설정’ → ‘언어’에서 원하는 언어를 선택하세요. ‘시스템 설정 따르기’를 선택할 수도 있습니다.</p>
+      </details>
+      <details>
+        <summary>iCloud 비공개 백업은 어떻게 작동하나요?</summary>
+        <p>기능을 켜면 이용자 본인의 Apple iCloud 계정을 통해 기기 간에 데이터가 동기화될 수 있습니다. 저희는 이용자의 iCloud 데이터를 열람하거나 관리할 수 없습니다.</p>
+      </details>
+      <details>
+        <summary>Face ID 잠금이 생체인식 데이터를 저장하나요?</summary>
+        <p>Face ID 또는 Touch ID 인증은 iOS에서 처리합니다. 앱은 생체인식 데이터에 접근하거나 이를 저장하지 않습니다.</p>
+      </details>
+      <details>
+        <summary>데이터가 서버로 전송되나요?</summary>
+        <p>습관 항목, 기록, 메모, 통계는 기본적으로 기기에 저장됩니다. 회원 가입이 필요하지 않으며 습관 기록을 저장하는 자체 서버를 사용하지 않습니다.</p>
+      </details>
+
+      <h2>의견 보내기</h2>
+      <p>구입이나 구입 복원, 알림, iCloud 동기화, CSV 내보내기, Face ID 잠금, 통계 이미지 저장에 문제가 있다면 이메일로 문의해 주세요.</p>
+
+      <h2>개인정보 처리방침</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#ko" hreflang="ko">개인정보 처리방침 보기</a></p>
+      <footer>© Jidian Check</footer>
+    </article>
+
+    <article id="fr" lang="fr" data-language-label="Choisir la langue">
+      <h1>Assistance Jidian Check</h1>
+      <p class="date">Dernière mise à jour : <time datetime="2026-12-11">11 décembre 2026</time></p>
+      <p>Merci d’utiliser Jidian Check. Si vous rencontrez un problème ou souhaitez proposer une fonctionnalité, consultez les questions fréquentes ou contactez-nous.</p>
+
+      <h2>Nous contacter</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>Pour nous aider à résoudre le problème, indiquez le modèle de votre appareil, la version d’iOS ou d’iPadOS, la version de l’application, l’écran concerné et les étapes permettant de reproduire le problème.</p>
+      <p>Dans l’application, vous pouvez aussi ouvrir « Réglages » → « Votre avis » et choisir « Écrire un e-mail » ou « Copier l’adresse e-mail ».</p>
+
+      <h2>Questions fréquentes</h2>
+      <h3>Suivi et rappels</h3>
+      <details>
+        <summary>Comment créer une habitude ?</summary>
+        <p>Touchez le bouton d’ajout, saisissez le nom, puis choisissez la couleur, le mode de suivi et la fréquence. L’icône est sélectionnée automatiquement en fonction du nom.</p>
+      </details>
+      <details>
+        <summary>Quelle est la différence entre suivi rapide et suivi avec note ?</summary>
+        <p>Le « Suivi rapide » convient aux habitudes que vous pouvez valider d’un seul geste, comme boire de l’eau. Le « Suivi avec note » convient aux activités que vous souhaitez commenter, comme une séance de sport ou de révision.</p>
+      </details>
+      <details>
+        <summary>Comment valider une habitude aujourd’hui ?</summary>
+        <p>Dans « Aujourd’hui », touchez le cercle à gauche de l’habitude. En mode « Suivi avec note », vous pouvez saisir une note après la validation.</p>
+      </details>
+      <details>
+        <summary>Comment consulter ou modifier une note ?</summary>
+        <p>Ouvrez le détail de l’habitude et choisissez une date dans le calendrier. La section « Suivi du jour » permet de consulter, d’ajouter ou de modifier la note.</p>
+      </details>
+      <details>
+        <summary>Comment annuler une réalisation du jour ?</summary>
+        <p>Ouvrez le détail de l’habitude. Dans « Fait aujourd’hui », choisissez « Annuler la réalisation du jour ».</p>
+      </details>
+      <details>
+        <summary>Comment enregistrer ou annuler une réalisation passée ?</summary>
+        <p>Dans le calendrier d’une habitude active, choisissez une date passée. Dans « Suivi du jour », touchez « Noter une réalisation passée » ou, si elle est déjà validée, « Annuler la réalisation passée ». Les dates futures ne peuvent pas être validées et les habitudes terminées sont en lecture seule.</p>
+      </details>
+      <details>
+        <summary>Comment programmer un rappel ?</summary>
+        <p>Dans le détail de l’habitude, activez « Rappel quotidien » et choisissez une heure. Le rappel est déclenché sur votre appareil.</p>
+      </details>
+      <details>
+        <summary>Que faire si je ne reçois pas de rappel ?</summary>
+        <p>Vérifiez que le rappel de l’habitude est activé et que les notifications sont autorisées sur votre appareil. Vérifiez aussi les modes Concentration, Ne pas déranger et économie d’énergie, ainsi que les réglages des notifications.</p>
+      </details>
+      <details>
+        <summary>Comment consulter le calendrier et l’historique ?</summary>
+        <p>Ouvrez le détail de l’habitude pour voir les dates validées, la série en cours, le nombre total de réalisations et les notes du jour.</p>
+      </details>
+      <details>
+        <summary>Comment arrêter ou reprendre une habitude ?</summary>
+        <p>Dans le détail d’une habitude, vous pouvez mettre fin à son suivi, puis le réactiver si nécessaire.</p>
+      </details>
+      <details>
+        <summary>Pourquoi ne puis-je plus créer d’habitude ?</summary>
+        <p>La version gratuite permet de suivre jusqu’à deux habitudes actives à la fois. Mettez fin à une habitude pour libérer une place tout en conservant son historique, ou passez à Pro pour un nombre illimité d’habitudes.</p>
+      </details>
+
+      <h3>Concentration</h3>
+      <details>
+        <summary>Comment démarrer une séance de concentration ?</summary>
+        <p>Ouvrez « Concentration », touchez « Modifier la durée », puis choisissez une durée prédéfinie ou saisissez de 1 à 180 minutes. Sélectionnez un mode et touchez « Commencer une séance ». Vous pouvez enregistrer une durée que vous utilisez souvent.</p>
+      </details>
+      <details>
+        <summary>Quelle est la différence entre les deux modes de concentration ?</summary>
+        <p>Le mode « En continu » ne permet pas de mettre la séance en pause. Quitter l’application ou verrouiller l’écran avant la fin l’interrompt. En mode « Flexible », vous pouvez mettre la séance en pause et la reprendre. Tant que le minuteur tourne, il continue même si vous quittez l’application ou verrouillez l’écran.</p>
+      </details>
+      <details>
+        <summary>Combien de séances sont gratuites ?</summary>
+        <p>Vous pouvez terminer 15 séances de concentration gratuitement. Les séances interrompues ou arrêtées avant la fin ne sont pas décomptées. Une fois les séances gratuites utilisées, votre historique reste accessible. Pro est requis pour lancer une nouvelle séance.</p>
+      </details>
+      <details>
+        <summary>Où consulter les statistiques et l’historique des séances ?</summary>
+        <p>Après une première séance terminée, ouvrez « Statistiques » → « Statistiques de concentration » pour voir le nombre de séances terminées sur les 7 derniers jours, ce mois-ci et depuis le début. Touchez « Historique des séances » pour voir chaque séance. L’historique est conservé sur cet appareil.</p>
+      </details>
+
+      <h3>Widgets de l’écran d’accueil</h3>
+      <details>
+        <summary>Comment ajouter le widget et choisir les habitudes affichées ?</summary>
+        <p>Maintenez le doigt sur une zone vide de l’écran d’accueil. Dans la galerie de widgets, recherchez et ajoutez Jidian Check. Maintenez ensuite le doigt sur le widget pour le modifier et choisir les habitudes et leur ordre. Les tailles petite, moyenne et grande affichent respectivement jusqu’à 1, 3 et 5 habitudes.</p>
+      </details>
+      <details>
+        <summary>Comment valider une habitude depuis le widget ?</summary>
+        <p>Vous pouvez valider une habitude en mode « Suivi rapide » directement dans le widget. En mode « Suivi avec note », le bouton de note ouvre l’application pour valider l’habitude et saisir une note.</p>
+      </details>
+      <details>
+        <summary>Pourquoi une habitude n’apparaît-elle pas dans le widget ?</summary>
+        <p>Le widget affiche les habitudes actives. Lorsque « Verrouillage Face ID » est activé, les habitudes protégées par « Protéger par verrouillage » sont masquées, et leur nom est absent des rappels. Pour afficher une habitude dans le widget, désactivez « Protéger par verrouillage » dans son détail.</p>
+      </details>
+
+      <h3>Statistiques</h3>
+      <details>
+        <summary>Que puis-je voir dans les statistiques ?</summary>
+        <p>La version gratuite affiche le bilan du mois, le comparatif hebdomadaire par habitude, la progression des objectifs et l’évolution sur les 7 derniers jours. Pro ajoute l’évolution et le classement pour une période choisie, la répartition par fréquence et les séries.</p>
+      </details>
+      <details>
+        <summary>Comment consulter l’évolution sur une période précise ?</summary>
+        <p>Avec Pro, ouvrez « Statistiques », puis le menu des dates dans « Évolution des habitudes ». Sélectionnez une période prédéfinie ou « Choisir les dates » pour définir les dates de début et de fin.</p>
+      </details>
+      <details>
+        <summary>Comment enregistrer une image des statistiques ?</summary>
+        <p>Avec Pro, touchez « Enregistrer l’image dans Photos » dans les statistiques pour enregistrer une image de la page entière. Une autorisation d’ajout à Photos peut être nécessaire.</p>
+      </details>
+
+      <h3>Pro et achats</h3>
+      <details>
+        <summary>Comment passer à Pro ?</summary>
+        <p>Choisissez l’option de mise à niveau dans l’application pour acheter Pro via l’App Store. La facturation et les remboursements sont gérés par l’App Store d’Apple.</p>
+      </details>
+      <details>
+        <summary>Comment restaurer mon achat ?</summary>
+        <p>Si vous avez déjà acheté Pro, choisissez « Restaurer les achats » sur l’écran de mise à niveau. Utilisez le même compte Apple que lors de l’achat.</p>
+      </details>
+      <details>
+        <summary>Que comprend Pro ?</summary>
+        <p>Un nombre illimité d’habitudes et de séances, l’exportation CSV, la sauvegarde iCloud privée, le verrouillage Face ID, des statistiques avancées et l’enregistrement des images de statistiques.</p>
+      </details>
+      <details>
+        <summary>Comment exporter des fichiers CSV ?</summary>
+        <p>Avec Pro, ouvrez « Réglages » → « Fonctionnalités Pro » et choisissez « Exporter en CSV ». L’application crée un fichier pour les habitudes et l’historique, et un autre pour les statistiques. Le menu de partage permet de les enregistrer ou de les envoyer.</p>
+      </details>
+
+      <h3>Langue, sauvegarde et confidentialité</h3>
+      <details>
+        <summary>Comment changer la langue de l’application ?</summary>
+        <p>Ouvrez « Réglages » → « Langue », puis choisissez une langue ou sélectionnez « Selon le système ».</p>
+      </details>
+      <details>
+        <summary>Comment fonctionne la sauvegarde iCloud privée ?</summary>
+        <p>Si vous l’activez, les données peuvent être synchronisées entre vos appareils à l’aide de votre propre compte Apple iCloud. Nous ne pouvons pas consulter ni gérer les données de votre compte iCloud.</p>
+      </details>
+      <details>
+        <summary>Le verrouillage Face ID conserve-t-il des données biométriques ?</summary>
+        <p>Non. iOS gère l’authentification Face ID ou Touch ID. L’application n’accède pas à vos données biométriques et ne les conserve pas.</p>
+      </details>
+      <details>
+        <summary>Mes données sont-elles envoyées à un serveur ?</summary>
+        <p>Par défaut, vos habitudes, votre historique, vos notes et vos statistiques restent sur votre appareil. L’application ne nécessite pas de compte et n’utilise pas de serveur propre pour conserver vos données de suivi.</p>
+      </details>
+
+      <h2>Vos retours</h2>
+      <p>En cas de problème lié à l’achat, à sa restauration, aux rappels, à iCloud, à l’exportation CSV, au verrouillage Face ID ou à l’enregistrement d’images, contactez-nous par e-mail.</p>
+
+      <h2>Politique de confidentialité</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#fr" hreflang="fr">Consulter la politique de confidentialité</a></p>
+      <footer>© Jidian Check</footer>
+    </article>
+
+    <article id="de" lang="de" data-language-label="Sprache auswählen">
+      <h1>Jidian Check Support</h1>
+      <p class="date">Letzte Aktualisierung: <time datetime="2026-12-11">11. Dezember 2026</time></p>
+      <p>Danke, dass du Jidian Check verwendest. Bei Fragen oder Verbesserungsvorschlägen kannst du die häufig gestellten Fragen lesen oder uns kontaktieren.</p>
+
+      <h2>Kontakt</h2>
+      <p><a href="mailto:764725516@qq.com">764725516@qq.com</a></p>
+      <p>Schick uns bitte das Gerätemodell, die iOS- oder iPadOS-Version, die App-Version, den betroffenen Bildschirm und die Schritte, mit denen sich das Problem nachvollziehen lässt.</p>
+      <p>In der App kannst du auch unter „Einstellungen“ → „Feedback“ die Option „E-Mail schreiben“ oder „E-Mail-Adresse kopieren“ wählen.</p>
+
+      <h2>Häufig gestellte Fragen</h2>
+      <h3>Erfassung und Erinnerungen</h3>
+      <details>
+        <summary>Wie lege ich eine Gewohnheit an?</summary>
+        <p>Tippe auf die Schaltfläche zum Hinzufügen. Gib einen Namen ein und wähle die Farbe, die Art der Erfassung und die Häufigkeit. Das Symbol wird passend zum Namen automatisch ausgewählt.</p>
+      </details>
+      <details>
+        <summary>Was ist der Unterschied zwischen den beiden Erfassungsarten?</summary>
+        <p>„Schnell abhaken“ ist für einfache Gewohnheiten wie Wassertrinken oder frühes Schlafengehen gedacht. Bei „Mit Notiz abhaken“ kannst du eine Notiz hinterlegen, etwa zum Training oder Lernen.</p>
+      </details>
+      <details>
+        <summary>Wie hake ich eine Gewohnheit für heute ab?</summary>
+        <p>Tippe unter „Heute“ auf den Kreis links neben der Gewohnheit. Bei „Mit Notiz abhaken“ kannst du danach eine Notiz hinzufügen.</p>
+      </details>
+      <details>
+        <summary>Wie sehe oder bearbeite ich Notizen?</summary>
+        <p>Öffne die Details der Gewohnheit und wähle ein Datum im Kalender. Unter „Tagesübersicht“ kannst du die Notiz ansehen, hinzufügen oder bearbeiten.</p>
+      </details>
+      <details>
+        <summary>Wie mache ich die heutige Erledigung rückgängig?</summary>
+        <p>Öffne die Details der Gewohnheit und tippe unter „Heute erledigt“ auf „Heutige Erledigung rückgängig machen“.</p>
+      </details>
+      <details>
+        <summary>Wie trage ich eine frühere Erledigung nach oder mache sie rückgängig?</summary>
+        <p>Wähle im Kalender einer aktiven Gewohnheit ein vergangenes Datum. Tippe unter „Tagesübersicht“ auf „Erledigung nachtragen“ oder bei einer bereits markierten Erledigung auf „Nachtrag rückgängig machen“. Zukünftige Daten kannst du nicht markieren, und Einträge beendeter Gewohnheiten lassen sich nur ansehen.</p>
+      </details>
+      <details>
+        <summary>Wie richte ich Erinnerungen ein?</summary>
+        <p>Aktiviere in den Details der Gewohnheit „Tägliche Erinnerung“ und wähle eine Uhrzeit. Die Erinnerung wird auf deinem Gerät ausgelöst.</p>
+      </details>
+      <details>
+        <summary>Was kann ich tun, wenn Erinnerungen fehlen?</summary>
+        <p>Prüfe, ob die Erinnerung für die Gewohnheit und die Mitteilungen für die App aktiviert sind. Überprüfe außerdem Fokus, „Nicht stören“, den Stromsparmodus und die Mitteilungseinstellungen.</p>
+      </details>
+      <details>
+        <summary>Wo finde ich Kalender und Verlauf?</summary>
+        <p>Öffne die Details der Gewohnheit. Dort findest du die Erledigungstage, die aktuelle Serie, die Gesamtzahl der Erledigungen und deine Tagesnotizen.</p>
+      </details>
+      <details>
+        <summary>Wie beende oder reaktiviere ich eine Gewohnheit?</summary>
+        <p>Öffne die Details einer Gewohnheit, um sie zu beenden. Du kannst sie bei Bedarf wieder aktivieren.</p>
+      </details>
+      <details>
+        <summary>Warum kann ich keine weitere Gewohnheit anlegen?</summary>
+        <p>In der kostenlosen Version kannst du bis zu zwei Gewohnheiten gleichzeitig aktiv verfolgen. Beende eine Gewohnheit, um einen Platz freizugeben und ihren Verlauf zu behalten, oder nutze Pro für unbegrenzt viele Gewohnheiten.</p>
+      </details>
+
+      <h3>Fokus-Timer</h3>
+      <details>
+        <summary>Wie starte ich eine Fokus-Sitzung?</summary>
+        <p>Öffne „Fokus“ und tippe auf „Dauer ändern“. Wähle eine Vorgabe oder gib 1 bis 180 Minuten ein. Wähle einen Modus und tippe auf „Fokus starten“. Eine häufig genutzte Dauer kannst du speichern.</p>
+      </details>
+      <details>
+        <summary>Was unterscheidet die beiden Fokusmodi?</summary>
+        <p>Im Modus „Ohne Pause“ kannst du den Timer nicht anhalten. Wenn du die App vor Ablauf verlässt oder das Display sperrst, endet die Sitzung. Im Modus „Mit Pause“ kannst du pausieren und fortsetzen. Solange der Timer läuft, zählt er auch weiter, wenn du die App verlässt oder das Display sperrst.</p>
+      </details>
+      <details>
+        <summary>Wie viele Fokus-Sitzungen sind kostenlos?</summary>
+        <p>Du kannst 15 Fokus-Sitzungen kostenlos abschließen. Vorzeitig beendete oder unterbrochene Sitzungen werden nicht abgezogen. Dein Verlauf bleibt danach verfügbar. Für weitere Sitzungen brauchst du Pro.</p>
+      </details>
+      <details>
+        <summary>Wo finde ich die Fokusstatistik und den Verlauf?</summary>
+        <p>Sobald du eine Sitzung abgeschlossen hast, findest du unter „Statistik“ → „Fokusstatistik“ die Anzahl der abgeschlossenen Sitzungen der letzten 7 Tage, des aktuellen Monats und insgesamt. Tippe auf „Fokusverlauf“, um einzelne Sitzungen zu sehen. Der Verlauf wird auf diesem Gerät gespeichert.</p>
+      </details>
+
+      <h3>Widgets für den Home-Bildschirm</h3>
+      <details>
+        <summary>Wie füge ich das Widget hinzu und wähle Gewohnheiten aus?</summary>
+        <p>Halte eine freie Stelle auf dem Home-Bildschirm gedrückt, öffne die Widget-Galerie, suche Jidian Check und füge das Widget hinzu. Halte das Widget anschließend gedrückt, um es zu bearbeiten und Gewohnheiten sowie ihre Reihenfolge auszuwählen. Das kleine, mittlere und große Widget zeigt bis zu 1, 3 bzw. 5 Gewohnheiten.</p>
+      </details>
+      <details>
+        <summary>Wie hake ich eine Gewohnheit im Widget ab?</summary>
+        <p>Mit „Schnell abhaken“ kannst du die Gewohnheit direkt im Widget abhaken. Bei „Mit Notiz abhaken“ öffnet die Notizschaltfläche die App, in der du die Gewohnheit abhaken und eine Notiz eingeben kannst.</p>
+      </details>
+      <details>
+        <summary>Warum fehlt eine Gewohnheit im Widget?</summary>
+        <p>Das Widget zeigt aktive Gewohnheiten. Bei aktiver „Face-ID-Sperre“ sind Gewohnheiten mit „Mit Sperre schützen“ ausgeblendet. Ihre Namen fehlen auch in Erinnerungen. Wenn du eine Gewohnheit im Widget sehen möchtest, deaktiviere „Mit Sperre schützen“ in ihren Details.</p>
+      </details>
+
+      <h3>Statistik</h3>
+      <details>
+        <summary>Was sehe ich in der Statistik?</summary>
+        <p>Kostenlos siehst du den Monatsüberblick, den Wochenvergleich der Gewohnheiten, deinen Zielfortschritt und den Verlauf der letzten 7 Tage. Pro ergänzt Verlauf und Rangliste für einen gewählten Zeitraum, die Verteilung nach Häufigkeit und Serien.</p>
+      </details>
+      <details>
+        <summary>Wie zeige ich den Verlauf für einen bestimmten Zeitraum an?</summary>
+        <p>Öffne mit Pro „Statistik“ und dann das Datumsmenü unter „Verlauf der Erledigungen“. Wähle eine Vorgabe oder lege über „Zeitraum auswählen“ ein Start- und Enddatum fest.</p>
+      </details>
+      <details>
+        <summary>Wie speichere ich ein Statistikbild?</summary>
+        <p>Tippe mit Pro in der Statistik auf „Statistikbild in „Fotos“ speichern“, um die gesamte Statistikseite als Bild zu speichern. Eventuell musst du das Speichern in „Fotos“ erlauben.</p>
+      </details>
+
+      <h3>Pro und Käufe</h3>
+      <details>
+        <summary>Wie wechsle ich zu Pro?</summary>
+        <p>Wähle in der App das Upgrade und schalte Pro über einen In-App-Kauf frei. Zahlungen und Erstattungen wickelt der App Store von Apple ab.</p>
+      </details>
+      <details>
+        <summary>Wie stelle ich einen Kauf wieder her?</summary>
+        <p>Wenn du Pro bereits gekauft hast, wähle im Upgrade-Bereich „Käufe wiederherstellen“. Melde dich mit demselben Apple Account an, mit dem du den Kauf getätigt hast.</p>
+      </details>
+      <details>
+        <summary>Was ist in Pro enthalten?</summary>
+        <p>Unbegrenzt viele Gewohnheiten und Fokus-Sitzungen, CSV-Export, privates iCloud-Backup, Face-ID-Sperre, erweiterte Statistiken und das Speichern von Statistikbildern.</p>
+      </details>
+      <details>
+        <summary>Wie exportiere ich CSV-Dateien?</summary>
+        <p>Öffne mit Pro „Einstellungen“ → „Pro-Funktionen“ und wähle „CSV exportieren“. Die App erstellt eine Datei für Gewohnheiten und Einträge und eine zweite für die Statistik. Du kannst sie über das Teilen-Menü speichern oder versenden.</p>
+      </details>
+
+      <h3>Sprache, Backup und Datenschutz</h3>
+      <details>
+        <summary>Wie ändere ich die App-Sprache?</summary>
+        <p>Öffne „Einstellungen“ → „Sprache“ und wähle eine Sprache oder „Systemeinstellung“.</p>
+      </details>
+      <details>
+        <summary>Wie funktioniert das private iCloud-Backup?</summary>
+        <p>Wenn du es aktivierst, können die Daten über deinen eigenen iCloud-Account zwischen deinen Geräten synchronisiert werden. Wir können deine iCloud-Daten weder einsehen noch verwalten.</p>
+      </details>
+      <details>
+        <summary>Speichert die Face-ID-Sperre biometrische Daten?</summary>
+        <p>Nein. Die Authentifizierung mit Face ID oder Touch ID erfolgt durch iOS. Die App greift nicht auf biometrische Daten zu und speichert sie nicht.</p>
+      </details>
+      <details>
+        <summary>Werden meine Daten auf einen Server hochgeladen?</summary>
+        <p>Deine Gewohnheiten, Einträge, Notizen und Statistiken werden standardmäßig auf deinem Gerät gespeichert. Du brauchst kein Konto und wir verwenden keinen eigenen Server, um deine Einträge zu speichern.</p>
+      </details>
+
+      <h2>Feedback</h2>
+      <p>Wenn du Probleme mit Käufen, der Wiederherstellung, Erinnerungen, iCloud, dem CSV-Export, der Face-ID-Sperre oder dem Speichern von Statistikbildern hast, kontaktiere uns per E-Mail.</p>
+
+      <h2>Datenschutzerklärung</h2>
+      <p><a href="https://wesleyh0.github.io/jidian-daka-privacy/privacy.html#de" hreflang="de">Datenschutzerklärung ansehen</a></p>
+      <footer>© Jidian Check</footer>
+    </article>
+
+  </main>
+
+  <script>
+    const navigation = document.querySelector('nav');
+    const languageLinks = [...navigation.querySelectorAll('a')];
+    const pages = [...document.querySelectorAll('main article[lang]')];
+    const supportedLanguages = new Set(pages.map(page => page.lang));
+
+    function matchBrowserLanguage(preference) {
+      const [language, ...subtags] = preference.toLowerCase().split('-');
+      if (language === 'zh') {
+        if (subtags.includes('hans')) return 'zh-Hans';
+        if (subtags.includes('hk') || subtags.includes('mo')) return 'zh-Hant-HK';
+        if (subtags.includes('tw') || subtags.includes('hant')) return 'zh-Hant-TW';
+        return 'zh-Hans';
+      }
+      return supportedLanguages.has(language) ? language : null;
+    }
+
+    function languageFromUrl() {
+      const requestedLanguage = window.location.hash.slice(1).toLowerCase();
+      return pages.find(page => page.lang.toLowerCase() === requestedLanguage)?.lang;
+    }
+
+    function showLanguage(language) {
+      for (const page of pages) {
+        const active = page.lang === language;
+        page.hidden = !active;
+        if (active) {
+          document.documentElement.lang = language;
+          document.title = page.querySelector('h1').textContent;
+          navigation.setAttribute('aria-label', page.dataset.languageLabel);
+        }
+      }
+      for (const link of languageLinks) {
+        if (link.hreflang === language) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+    }
+
+    function syncLanguage() {
+      const preferences = navigator.languages?.length
+        ? navigator.languages
+        : [navigator.language || ''];
+      const browserLanguage = preferences.map(matchBrowserLanguage).find(Boolean);
+      showLanguage(languageFromUrl() || browserLanguage || 'en');
+    }
+
+    navigation.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (window.location.hash !== link.hash) history.pushState(null, '', link.hash);
+      showLanguage(link.hreflang);
+      window.scrollTo(0, 0);
+    });
+
+    window.addEventListener('hashchange', syncLanguage);
+    syncLanguage();
+  </script>
 </body>
 </html>
